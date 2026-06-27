@@ -39,7 +39,7 @@ Aplikasi terdiri dari **7 halaman**, yaitu:
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/pbpm-simahasiswa.git
+git clone https://github.com/Anaysuru/pbpm-simahasiswa.git
 cd pbpm-simahasiswa
 ```
 
