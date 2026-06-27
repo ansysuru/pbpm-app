@@ -1,0 +1,17 @@
+# Query: bud
+# ContextLines: 1
+
+3 results - 1 file
+
+constants\Data.ts:
+   1  export const mahasiswaData = {
+   2:   nama: 'ANASTASIA SURU',
+   3    npm: '240403010017',
+
+   8    ipk: '3.75',
+   9:   email: 'anastasisuru22@gmail.com',
+  10    foto: null,
+
+  37      kode: 'TI-403',
+  38:     dosen: 'Ir. Budi Prakoso, M.T',
+  39      ruang: 'Ruang 1.2',
