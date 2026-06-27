@@ -160,7 +160,7 @@ pbpm-simahasiswa
 **GitHub**
 
 ```
-https://github.com/USERNAME/pbpm-simahasiswa
+https://github.com/ansysuru/pbpm-app
 ```
 
 **APK Appetize**

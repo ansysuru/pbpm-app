@@ -22,7 +22,7 @@ function ProfileCard() {
       <View style={styles.profileBg} />
       <View style={styles.profileAvatarRing}>
   <Image
-  source={require('../../assets/foto.jpg.png')}
+  source={require('../../assets/splash.png')}
   style={styles.profileAvatar}
 />
       </View>
