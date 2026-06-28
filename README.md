@@ -166,13 +166,12 @@ https://github.com/ansysuru/pbpm-app
 **APK Appetize**
 
 ```
-https://appetize.io/app/XXXXXXXX
-```
+https://appetize.io/app/b_y3vipooi2yimfcdyfiuwpnllpa```
 
 **Video Demo**
 
 ```
-https://youtu.be/XXXXXXXX
+https://youtu.be/7L5n9SPv6rM?si=4dxGIN5XhOJTDhPs
 ```
 
 ---
